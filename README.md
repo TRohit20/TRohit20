@@ -9,7 +9,7 @@
 
 - 🌱 Currently exploring **anything my curiosity trails**
 
-- 📝 I regularly write technical blogs on [rohit.log()](rohitlogs.com)
+- 📝 I regularly write technical blogs on [rohit.log()](https://rohitx.in/writing/)
 
 - 📫 How you can reach me? 👉🏻
 <a href="https://twitter.com/TRRohit20"><img src="https://img.shields.io/badge/Twitter-%231DA1F2.svg?style=for-the-badge&logo=Twitter&logoColor=white"></a>

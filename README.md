@@ -7,7 +7,7 @@
  
 - 🧑🏻‍💻 Consulting and solving problems across different domains @realfastai, prev. drove meaningful impact through Healthcare at **Dr. Reddy's Laboratories**, maintaining [AsyncAPI](https://github.com/asyncapi/) and more.
 
-- 🌱 Currently exploring **anything my curiosity trails**
+- 🌱 Currently exploring **distributed systems, operating systems, GPUs and inference**
 
 - 📝 I regularly write technical blogs on [rohit.log()](https://rohitx.in/writing/)
 

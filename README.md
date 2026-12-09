@@ -19,15 +19,10 @@
 - ⚡ Fun fact **Not just a geek, I play cricket, basketball, video games, dive into finance occasionally and workout consistently**
 --- 
 
-## 🎤 Blogs and Talks:
+## Writing and talks
 
+- [Read my latest articles on rohitx.in](https://rohitx.in/writing/)
 - Talk: [Peer Mentorship: The Key to a Vibrant and Inclusive Open Source Community](https://sched.co/1K5HG), Open Source Summit North America, Vancouver, Canada, 2023
-<!-- BLOGPOSTS:START -->
- - 🚀 [&quot;Exponential Growth&quot; is only conceptual: Data is a bigger constraint than compute for AI.](https://rohitt.hashnode.dev/data-is-a-bigger-constraint-than-compute-for-ai)
- - 🚀 [Build Interactive UIs with IconButton in Flutter](https://rohitt.hashnode.dev/build-interactive-uis-with-iconbutton-in-flutter)
- - 🙌 [Build better Screens: Cards in Flutter](https://rohitt.hashnode.dev/build-better-screens-cards-in-flutter)
- - 🙌 [The ultimate Showdown: Flutter VS React-Native](https://rohitt.hashnode.dev/flutter-vs-react-native)
- - 🙌 [Flutter- How you can learn the entire widget catalog!](https://rohitt.hashnode.dev/flutter-how-you-can-learn-the-entire-widget-catalog)<!-- BLOGPOSTS:END -->
 
 ---
 
